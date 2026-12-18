@@ -1,10 +1,10 @@
-# Respiratory Sound Classification (ICBHI 2017)
+# Respiratory Sound Classification: lung sounds (ICBHI 2017)
 
 Deep-learning models that listen to a single breathing cycle recorded with a stethoscope and classify it as **normal**, **crackle**, **wheeze** or **both**. Crackles and wheezes are the two sounds doctors listen for when they check for asthma, COPD and pneumonia.
 
 All models are trained **from scratch**, with no pretrained weights, on the public [ICBHI 2017 Respiratory Sound Database](https://bhichallenge.med.auth.gr/ICBHI_2017_Challenge).
 
-> Research project for DigiBiomics. Not a medical device.
+> Part of a **DigiBiomics** research project on classifying respiratory sounds: **lung sounds and coughs**. This repository holds the lung-sound work. Not a medical device.
 
 ## Highlights
 
