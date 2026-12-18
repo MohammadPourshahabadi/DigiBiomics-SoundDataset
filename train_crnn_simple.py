@@ -48,9 +48,10 @@ import librosa
 # ---------------------------------------------------------------------#
 # PATHS & CONFIG
 # ---------------------------------------------------------------------#
-BASE_PATH = "/content/drive/MyDrive/Colab Notebooks/Datasets/ICBHI 2017 Challenge/ICBHI_final_database"
+# Set ICBHI_PATH / RESULTS_PATH to run outside Google Colab
+BASE_PATH = os.environ.get("ICBHI_PATH", "/content/drive/MyDrive/Colab Notebooks/Datasets/ICBHI 2017 Challenge/ICBHI_final_database")
 
-RESULT_ROOT = "/content/drive/MyDrive/Colab Notebooks/Datasets"
+RESULT_ROOT = os.environ.get("RESULTS_PATH", "/content/drive/MyDrive/Colab Notebooks/Datasets")
 RESULT_DIR = os.path.join(RESULT_ROOT, "Resultfornewmodel")
 os.makedirs(RESULT_DIR, exist_ok=True)
 print("Saving results to:", RESULT_DIR)
